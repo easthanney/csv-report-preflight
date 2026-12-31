@@ -41,6 +41,12 @@ python test_preflight.py
 
 If you also need to recalculate explicit reported numeric claims against authorised CSV files and receive a structured evidence receipt, see the separate [CSV Numeric Claim Checker on Agensi](https://www.agensi.io/skills/csv-numeric-claim-checker). The free preflight works independently and does not require a purchase or an Agensi account.
 
+## Optional hosted reconciliation
+
+If an authorised workflow needs to compare an actual keyed dataset against a baseline and independently approved additions, removals or replacements, see our separate [Dataset Reconciliation – Approved Changes Gate on Apify](https://apify.com/sameitem_tools/declared-dataset-integrity-gate). It returns PASS/FAIL evidence for authorised non-sensitive public or fictional data only (up to 10,000 rows per snapshot, 4 MB). It does not verify source truth. $0.05 per completed audit; retrieval charges may apply. The free CSV preflight works independently; no hosted upload, purchase or account is required.
+
+Apify Actor ID: `PkfGVj3cxfAOc1fT4`. [Read public Actor metadata](https://api.apify.com/v2/acts/PkfGVj3cxfAOc1fT4). Metadata lookup does not execute an audit.
+
 ## License
 
 Free companion only: [MIT](LICENSE). Separate paid product is not part of this repository or license.
